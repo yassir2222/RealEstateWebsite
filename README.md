@@ -994,15 +994,8 @@ This project is licensed under the **MIT License**
         
 ### 👨‍💻 Author
         
-**Aayush Vaghela**
-        
-<a href="https://github.com/AAYUSH412">
-  <img src="https://img.shields.io/badge/GitHub-AAYUSH412-181717?style=for-the-badge&logo=github" alt="GitHub">
-</a>
-        
-<a href="mailto:aayushvaghela12@gmail.com">
-  <img src="https://img.shields.io/badge/Email-aayushvaghela12@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
-</a>
+**Yassir Lambrass**
+      
 
 </td>
     </tr>
